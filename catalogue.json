@@ -1,1 +1,6 @@
-{"version":1,"items":[{"key":"daily-potion","type":"item","id":7,"price":100,"currency":"gold","stock":5,"reset":"daily"}]}
+{
+  "version": 3,
+  "banners": [{"image":"MarketDailyBanner", "category":"Daily"}],
+  "items": [{"key":"daily-stamina","type":"item","id":1,"price":100,"currency":"gold","stock":5,"reset":"daily","image":"StaminaDrinkArtwork"}]
+}
+

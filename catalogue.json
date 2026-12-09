@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 1,
   "banners": [
     {
       "image": "Banner1",
@@ -20,9 +20,13 @@
       "type": "item",
       "id": 7,
       "price": 100,
+      "originalPrice": 200,
       "currency": "gold",
+      "currencyIcon": 0,
       "stock": 5,
       "reset": "daily",
+      "badge": "HOT",
+      "featured": true,
       "image": "StaminaDrinkArtwork"
     }
   ]

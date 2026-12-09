@@ -1,5 +1,29 @@
 {
   "version": 3,
-  "banners": [{"image":"Banner1", "category":"Daily"}],
-  "items": [{"key":"daily-stamina","type":"item","id":7,"price":100,"currency":"gold","stock":5,"reset":"daily","image":"StaminaDrinkArtwork"}]
+  "banners": [
+    {
+      "image": "Banner1",
+      "category": "Daily"
+    },
+    {
+      "image": "MarketWeeklyBanner",
+      "category": "Weekly"
+    },
+    {
+      "image": "MarketFeaturedBanner",
+      "category": "Featured"
+    }
+  ],
+  "items": [
+    {
+      "key": "daily-stamina",
+      "type": "item",
+      "id": 7,
+      "price": 100,
+      "currency": "gold",
+      "stock": 5,
+      "reset": "daily",
+      "image": "StaminaDrinkArtwork"
+    }
+  ]
 }

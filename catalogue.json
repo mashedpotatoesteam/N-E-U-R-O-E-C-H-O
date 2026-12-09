@@ -2,15 +2,15 @@
   "version": 1,
   "banners": [
     {
-      "image": "Banner1",
+      "image": "BG1",
       "category": "Daily"
     },
     {
-      "image": "MarketWeeklyBanner",
+      "image": "BG2",
       "category": "Weekly"
     },
     {
-      "image": "MarketFeaturedBanner",
+      "image": "BG3",
       "category": "Featured"
     }
   ],
@@ -27,7 +27,7 @@
       "reset": "daily",
       "badge": "HOT",
       "featured": true,
-      "image": "StaminaDrinkArtwork"
+      "image": "Banner1"
     }
   ]
 }

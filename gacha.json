@@ -18,6 +18,6 @@
     {"gachaId":"heroes",
       "enabled":true,
       "schedule":"daily",
-      "startTime":"18:00",
+      "startTime":"00:00",
       "endTime":"22:00"}
   ]}

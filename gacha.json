@@ -1,1 +1,23 @@
-{"version":1,"banners":[{"gachaId":"STANDARD","enabled":true,"schedule":"permanent"},{"gachaId":"NEURAL_AWAKENING","enabled":true,"schedule":"fixed","start":"2026-12-10T00:00:00Z","end":"2026-12-17T00:00:00Z"},{"gachaId":"WEEKEND_SUMMON","enabled":true,"schedule":"weekly","days":["Saturday","Sunday"]},{"gachaId":"NIGHT_SUMMON","enabled":true,"schedule":"daily","startTime":"18:00","endTime":"22:00"}]}
+{"version":1,"banners":
+  [
+    {"gachaId":"STANDARD",
+      "enabled":true,
+      "schedule":"permanent"
+    },
+    {"gachaId":"NEURAL_AWAKENING",
+      "enabled":true,
+      "schedule":"fixed",
+      "start":"2026-12-10T00:00:00Z",
+      "end":"2026-12-17T00:00:00Z"
+    },
+    {"gachaId":"WEEKEND_SUMMON",
+      "enabled":true,
+      "schedule":"weekly",
+      "days":["Saturday","Sunday"]
+    },
+    {"gachaId":"NIGHT_SUMMON",
+      "enabled":true,
+      "schedule":"daily",
+      "startTime":"18:00",
+      "endTime":"22:00"}
+  ]}

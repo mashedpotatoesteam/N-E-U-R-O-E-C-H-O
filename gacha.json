@@ -4,7 +4,7 @@
       "enabled":true,
       "schedule":"permanent"
     },
-    {"gachaId":"ZackBanner",
+    {"gachaId":"Zack",
       "enabled":true,
       "schedule":"fixed",
       "start":"2026-12-10T00:00:00Z",

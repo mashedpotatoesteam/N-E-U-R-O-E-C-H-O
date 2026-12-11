@@ -29,5 +29,15 @@
       "featured": true,
       "image": "Banner1"
     }
+    {
+      "key": "Exp-Booster",
+      "type": "item",
+      "id": 17,
+      "price": 20,
+      "currency": "item",
+      "currencyItemId": 38,
+      "stock": 1,
+      "reset": "daily"
+    }
   ]
 }
